@@ -132,6 +132,20 @@ app.MapWhen(
     });
 
 
+** Difference between encoding and encryption
+Encoding is used to convert data into a different format . Ex- Base64, URL encoding, UTF-8 encoding.
+Encryption is used to protect data from unauthorized access. Its used for data security using a key. Ex- AES, RSA.
+
+** difference between task and thread
+Thread represents an actual execution thread.
+Task represents an asynchronous unit of work that can be scheduled and executed using the ThreadPool.
+Thread: The worker that executes code.
+Task: The work that needs to be done.
+
+
+
+
+
 
 
 
